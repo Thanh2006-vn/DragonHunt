@@ -1,0 +1,61 @@
+# Unity generated data
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Dd]ata/
+
+# IDE generated files
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.unityproj
+*.user
+*.userprefs
+*.suo
+*.tmp
+*.pidb
+*.booproj
+*.mdb
+*.opendb
+*.VC.db
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Unity package and editor generated artifacts
+*.unitypackage
+*.apk
+*.aab
+*.app
+*.exe
+*.pdb
+
+# Third-party sprite packs and related animation assets are excluded from the public source repository.
+# See Assets/Art/ASSET_CREDITS.md and README.md.
+/Assets/Art/PixelKnights/
+/Assets/Art/PixelKnights.meta
+/Assets/Art/Dragons/
+/Assets/Art/Dragons.meta
+/Assets/Art/TiinyTileSet/
+/Assets/Art/TiinyTileSet.meta
+/Assets/Art/Animation/TinyTileSet/
+/Assets/Art/Animation/TinyTileSet.meta
+/Assets/Resources/PixelKnights/
+/Assets/Resources/PixelKnights.meta
+/Assets/Resources/Dragons/
+/Assets/Resources/Dragons.meta
