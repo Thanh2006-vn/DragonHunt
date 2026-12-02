@@ -133,6 +133,8 @@ namespace KnightsJn.UI
                 _knightController.SetControlsEnabled(false);
             }
 
+            Time.timeScale = 0f;
+
             if (gameOverPanel != null)
             {
                 gameOverPanel.SetActive(true);
